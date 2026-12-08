@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жемчужина — стоматология в Коврове без боли и спешки</title>
+  <meta name="description" content="Стоматология «Жемчужина» в Коврове, ул. Ватутина, 2Б. Помощь при острой боли, лечение кариеса и каналов, коронки, гигиена и детский приём. Работаем ежедневно.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,600;0,700;1,500&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <span>г. Ковров, ул. Ватутина, 2Б · <span id="live-status">Пн–Пт 08–20 · Сб 10–19 · Вс 09–19</span></span>
+      <span>Демо-концепт сайта (вариант №2) · фото и ориентиры цен заменяются на данные клиники</span>
+    </div>
+  </div>
+
+  <header class="site-bar" id="top">
+    <div class="container site-bar__inner">
+      <a class="logo-word" href="#top">
+        <strong>Жемчужина</strong>
+        <span>стоматология в Коврове</span>
+      </a>
+
+      <nav class="bar-nav" aria-label="Разделы сайта">
+        <a href="#compass">С чем вы пришли</a>
+        <a href="#compare">Сравнение лечения</a>
+        <a href="#clinic-tour">Кабинеты</a>
+        <a href="#visit-info">График и маршрут</a>
+      </nav>
+
+      <div class="bar-actions">
+        <a class="btn-terra" href="tel:+74923263333">Позвонить: <span class="nowrap">+7 (49232) 6-33-33</span></a>
+        <button class="bar-burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#compass">С чем вы пришли</a>
+      <a href="#compare">Сравнение лечения</a>
+      <a href="#clinic-tour">Кабинеты и приём</a>
+      <a href="#visit-info">График и маршрут</a>
+      <a class="btn-terra" href="tel:+74923263333">Позвонить: <span class="nowrap">+7 (49232) 6-33-33</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Полноширинный первый экран с фото-подложкой и быстрыми чипами-сценариями -->
+    <section class="hero-cinema">
+      <img class="hero-cinema__bg" src="assets/clinic-hero.jpg" alt="Стоматологический кабинет (демо-фото)" width="1200" height="800" fetchpriority="high">
+      <div class="hero-cinema__scrim" aria-hidden="true"></div>
+      <div class="container hero-cinema__content">
+        <p class="hero-badge">Работаем 7 дней в неделю · Рейтинг 4.0 на Яндекс Картах</p>
+        <h1 class="hero-cinema__title">Поможем с зубной болью сегодня и бережно вылечим без лишних услуг</h1>
+        <p class="hero-cinema__lead">
+          Стоматология «Жемчужина» на ул. Ватутина, 2Б: взрослый и детский приём, терапия, хирургия, коронки и профгигиена. План и стоимость называем до начала лечения.
+        </p>
+
+        <div class="hero-quick">
+          <span class="hero-quick__label">Выберите вашу ситуацию — сразу покажем, что делать:</span>
+          <div class="hero-chips">
+            <button class="chip-btn" type="button" data-symptom="ache">Ноет или болит зуб</button>
+            <button class="chip-btn" type="button" data-symptom="chip">Откололся край / выпала пломба</button>
+            <button class="chip-btn" type="button" data-symptom="crown">Нужна коронка или протез</button>
+            <button class="chip-btn" type="button" data-symptom="clean">Налёт, камень, гигиена</button>
+            <button class="chip-btn" type="button" data-symptom="child">Запись с ребёнком</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 2: Компас симптомов и решений -->
+    <section class="section compass" id="compass" aria-labelledby="compass-title">
+      <div class="container">
+        <div class="compass-head reveal">
+          <h2 class="sec-title" id="compass-title">Компас симптомов: что происходит и к кому идти</h2>
+          <p class="sec-sub">Пациенту не нужно разбираться в медицинских терминах. Нажмите на свою ситуацию — увидите, как проходит приём и что взять с собой.</p>
+        </div>
+
+        <div class="compass-layout">
+          <div class="symptom-tabs" role="tablist" aria-label="Ситуации пациентов">
+            <button class="sym-tab" type="button" role="tab" aria-selected="true" data-sym-tab="ache">
+              <strong>Ноет зуб, реагирует на горячее/холодное</strong>
+              <span>Вероятно: глубокий кариес или пульпит</span>
+            </button>
+            <button class="sym-tab" type="button" role="tab" aria-selected="false" data-sym-tab="chip">
+              <strong>Откололся кусочек или выпала старая пломба</strong>
+              <span>Вероятно: реставрация или замена пломбы</span>
+            </button>
+            <button class="sym-tab" type="button" role="tab" aria-selected="false" data-sym-tab="crown">
+              <strong>Зуб сильно разрушен или отсутствует</strong>
+              <span>Вероятно: коронка, мост или протез</span>
+            </button>
+            <button class="sym-tab" type="button" role="tab" aria-selected="false" data-sym-tab="clean">
+              <strong>Хочу убрать налёт, камень и освежить эмаль</strong>
+              <span>Профессиональная гигиена и отбеливание</span>
+            </button>
+            <button class="sym-tab" type="button" role="tab" aria-selected="false" data-sym-tab="child">
+              <strong>Нужен осмотр или лечение для ребёнка</strong>
+              <span>Приём детского стоматолога-терапевта</span>
+            </button>
+          </div>
+
+          <article class="symptom-answer" id="symptom-answer" aria-live="polite">
+            <div class="symptom-answer__top">
+              <span class="answer-doctor" id="ans-doctor">Врач: стоматолог-терапевт / хирург</span>
+              <span class="answer-price" id="ans-price">от 3 500 – 6 800 ₽ (демо-ориентир)</span>
+            </div>
+            <h3 id="ans-title">Что сделает врач на первом визите</h3>
+            <p id="ans-body">Проведёт осмотр и сделает прицельный снимок, чтобы понять, задет ли нерв. При острой боли снимет воспаление и поставит лекарство или проведёт лечение канала под местной анестезией.</p>
+            <div class="answer-prep">
+              <strong>Что подготовить перед звонком и визитом:</strong>
+              <p id="ans-prep">Запомните, какое обезболивающее и во сколько вы пили. Возьмите паспорт — если боль острая, скажите об этом администратору, чтобы найти ближайшее окно.</p>
+            </div>
+            <div class="answer-actions">
+              <a class="btn-terra" href="tel:+74923263333">Позвонить и записаться: <span class="nowrap">+7 (49232) 6-33-33</span></a>
+              <button class="btn-line" type="button" id="copy-phone-btn">Скопировать номер</button>
+            </div>
+            <p class="copy-note" id="copy-note" role="status" aria-live="polite"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 3: Интерактивное сравнение способов восстановления зуба -->
+    <section class="section section--charcoal compare" id="compare" aria-labelledby="compare-title">
+      <div class="container compare-grid">
+        <div class="compare-left reveal">
+          <h2 class="sec-title sec-title--light" id="compare-title">Пломба, коронка или протез: в чём разница</h2>
+          <p class="sec-sub sec-sub--light">
+            Выбор зависит от того, сколько своих тканей зуба осталось. Переключайте варианты, чтобы сравнить сроки, нагрузку и ориентировочный бюджет.
+          </p>
+
+          <div class="compare-tabs" role="tablist" aria-label="Способы восстановления зуба">
+            <button class="cmp-tab" type="button" role="tab" aria-selected="true" data-cmp="filling">
+              <span>01</span>
+              <div>
+                <strong>Световая пломба / реставрация</strong>
+                <small>Когда разрушено до 40% зуба</small>
+              </div>
+            </button>
+            <button class="cmp-tab" type="button" role="tab" aria-selected="false" data-cmp="crown">
+              <span>02</span>
+              <div>
+                <strong>Металлокерамическая коронка</strong>
+                <small>Когда зуб разрушен наполовину и больше</small>
+              </div>
+            </button>
+            <button class="cmp-tab" type="button" role="tab" aria-selected="false" data-cmp="bridge">
+              <span>03</span>
+              <div>
+                <strong>Мостовидный / съёмный протез</strong>
+                <small>Когда одного или нескольких зубов нет</small>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div class="compare-panel reveal" aria-live="polite">
+          <div class="compare-panel__head">
+            <span class="compare-tag" id="cmp-when">Показание: кариес, небольшой скол, замена пломбы</span>
+            <strong class="compare-price" id="cmp-price">от 3 500 ₽ · демо-ориентир</strong>
+          </div>
+
+          <h3 id="cmp-title">Световая пломба за один визит</h3>
+          <p id="cmp-desc">Врач убирает только поражённые ткани, изолирует зуб и послойно восстанавливает форму композитом под оттенок вашей эмали.</p>
+
+          <div class="compare-bars">
+            <div class="bar-metric">
+              <div class="bar-metric__top">
+                <span>Количество визитов</span>
+                <strong id="cmp-visits-val">1 визит (45–60 мин)</strong>
+              </div>
+              <div class="bar-track"><span class="bar-fill" id="cmp-visits-bar" style="width: 34%"></span></div>
+            </div>
+            <div class="bar-metric">
+              <div class="bar-metric__top">
+                <span>Устойчивость к жевательной нагрузке</span>
+                <strong id="cmp-load-val">Средняя (для небольших полостей)</strong>
+              </div>
+              <div class="bar-track"><span class="bar-fill" id="cmp-load-bar" style="width: 60%"></span></div>
+            </div>
+            <div class="bar-metric">
+              <div class="bar-metric__top">
+                <span>Срок службы при должном уходе</span>
+                <strong id="cmp-life-val">5–7 лет</strong>
+              </div>
+              <div class="bar-track"><span class="bar-fill" id="cmp-life-bar" style="width: 55%"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 4: Фото-тур по приёму -->
+    <section class="section tour" id="clinic-tour" aria-labelledby="tour-title">
+      <div class="container">
+        <div class="tour-head reveal">
+          <div>
+            <h2 class="sec-title" id="tour-title">Атмосфера и оснащение на Ватутина, 2Б</h2>
+            <p class="sec-sub">Ниже — демонстрационные фото. Переключайте вкладки, чтобы посмотреть этапы и кабинеты.</p>
+          </div>
+          <div class="tour-tabs" role="tablist" aria-label="Фотографии клиники">
+            <button class="tour-tab" type="button" role="tab" aria-selected="true" data-tour="cabinet">Кабинет</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-tour="consult">Разбор снимка</button>
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-tour="chair">Кресло и комфорт</button>
+          </div>
+        </div>
+
+        <figure class="tour-stage reveal">
+          <img id="tour-img" src="assets/clinic-hero.jpg" alt="Современный стоматологический кабинет (демо-фото)" width="1200" height="800" loading="lazy">
+          <figcaption class="tour-caption">
+            <strong id="tour-cap-title">Светлый терапевтический кабинет</strong>
+            <span id="tour-cap-text">Чистое рабочее пространство, изоляция рабочего поля и индивидуальный подбор анестезии перед лечением.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Секция 5: Живой график и маршрут -->
+    <section class="section section--stone visit" id="visit-info" aria-labelledby="visit-title">
+      <div class="container visit-grid">
+        <div class="visit-schedule reveal">
+          <h2 class="sec-title" id="visit-title">Ждём вас на ул. Ватутина, 2Б</h2>
+          <p class="sec-sub">1-й этаж, рядом с Площадью 200-летия города. Сегодняшний день выделен в расписании.</p>
+
+          <dl class="week-list" id="week-list">
+            <div data-day="1"><dt>Понедельник</dt><dd>08:00 – 20:00</dd></div>
+            <div data-day="2"><dt>Вторник</dt><dd>08:00 – 20:00</dd></div>
+            <div data-day="3"><dt>Среда</dt><dd>08:00 – 20:00</dd></div>
+            <div data-day="4"><dt>Четверг</dt><dd>08:00 – 20:00</dd></div>
+            <div data-day="5"><dt>Пятница</dt><dd>08:00 – 20:00</dd></div>
+            <div data-day="6"><dt>Суббота</dt><dd>10:00 – 19:00</dd></div>
+            <div data-day="0"><dt>Воскресенье</dt><dd>09:00 – 19:00</dd></div>
+          </dl>
+
+          <div class="visit-contacts">
+            <a class="btn-terra" href="tel:+74923263333">Позвонить: <span class="nowrap">+7 (49232) 6-33-33</span></a>
+            <a class="btn-line" href="https://yandex.ru/maps/org/zhemchuzhina/196290085611/?ll=41.312746%2C56.351132&z=14" target="_blank" rel="noopener noreferrer">Отзывы на Яндекс Картах (4.0)</a>
+          </div>
+        </div>
+
+        <div class="visit-map reveal">
+          <iframe
+            title="Карта проезда: Стоматология Жемчужина, ул. Ватутина, 2Б"
+            src="https://yandex.ru/map-widget/v1/?ll=41.312746%2C56.351132&z=16&pt=41.312746,56.351132,pm2rdm"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <a class="visit-map__link" href="https://yandex.ru/maps/10664/kovrov/house/ulitsa_vatutina_2b/YEgYdQZiQUQHQFtsfX90cH5kZA==/" target="_blank" rel="noopener noreferrer">
+            Открыть дом на Яндекс Картах и построить маршрут →
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom-foot">
+    <div class="container bottom-foot__inner">
+      <span>© Стоматология «Жемчужина» · г. Ковров, ул. Ватутина, 2Б · +7 (49232) 6-33-33</span>
+      <span>Демонстрационный проект (концепт «Компас пациента») · Имеются противопоказания, нужна консультация врача</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
